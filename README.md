@@ -2,6 +2,8 @@
 
 # dsh-bots
 
+[![腾讯 WorkBuddy](https://raw.githubusercontent.com/dushaobindoudou/dsh-plugin/main/assets/tencent-promo/tencent-workbuddy.png)](https://curl.qcloud.com/kmsgnXbm) [![腾讯云国际站](https://raw.githubusercontent.com/dushaobindoudou/dsh-plugin/main/assets/tencent-promo/tencent-cloud.png)](https://curl.qcloud.com/LwGF7bzd)
+
 **A multi-bot workbench for DeepSeek Harness (dsh)** —
 bridges the sdk-bots orchestration gateway into the dsh web
 shell: single bots, group chats, transcripts and live events, styled like the official UI.
